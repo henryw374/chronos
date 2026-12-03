@@ -102,13 +102,12 @@ namespace exists which contains a subset of the functions from `tick.core` which
 
 [![Clojars Project](https://img.shields.io/clojars/v/com.widdindustries/time-literals-temporal.svg)](https://clojars.org/com.widdindustries/time-literals-temporal)
 
-As of October 2025
+As of December 2026
 
-* [Temporal](https://github.com/tc39/proposal-temporal) has semi-stabilized at
-  `ecma stage 3`, meaning implementors
-  can still suggest changes 
+* [Temporal](https://github.com/tc39/proposal-temporal) has reached
+  `ecma stage 4`, which means no further changes will be made to the proposal
 * See [current browser support on MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Temporal)
-* Until widely available in browsers, a polyfill (e.g. [this](https://github.com/fullcalendar/temporal-polyfill)) of Temporal can be used.
+* If Temporal is not available in an environment you wish to target, a polyfill (e.g. [this](https://github.com/fullcalendar/temporal-polyfill)) can be used.
 
 ```html
     <script>
